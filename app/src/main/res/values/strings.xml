@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">SafeRoom</string>
+  <string name="tagline">Hotel / Airbnb: spot hidden cameras, honestly.</string>
+  <string name="language">Language</string>
+  <string name="tab_wifi">Wi-Fi</string>
+  <string name="tab_lens">Lens</string>
+  <string name="tab_infra">Infrared</string>
+  <string name="tab_checklist">Checklist</string>
+  <string name="tab_info">Info</string>
+  <string name="scan_title">Scan the room Wi-Fi</string>
+  <string name="scan_intro">Connect to the hotel/Airbnb Wi-Fi, then start the scan. SafeRoom looks for devices on the same network (ping, ARP, mDNS/Bonjour, SSDP/UPnP) and tests typical camera ports (RTSP 554, 8554, HTTP 80/8080…).
+
+⚠️ Honest limit: a camera not connected to this Wi-Fi (SD card, 4G, another network) will NOT appear here. Combine this with Lens, Infrared and the Checklist.</string>
+  <string name="scan_start">📡 Start Wi-Fi scan</string>
+  <string name="scan_again">📡 Run Wi-Fi scan again</string>
+  <string name="scan_running">⏳ Scanning…</string>
+  <string name="no_device">No device yet. Start a scan.</string>
+  <string name="suspect">🔴 SUSPECT</string>
+  <string name="check_device">🟠 Check this</string>
+  <string name="normal">🟢 Probably normal</string>
+  <string name="score">score %1$d</string>
+  <string name="unknown_device">Unknown device</string>
+  <string name="ip">IP: %1$s</string>
+  <string name="mac">MAC: %1$s</string>
+  <string name="vendor">Likely maker: %1$s</string>
+  <string name="open_ports">Open ports: %1$s</string>
+  <string name="clues">Clues: %1$s</string>
+  <string name="seen_via">Seen via: %1$s</string>
+  <string name="no_wifi">❌ No Wi-Fi detected. Connect to the room Wi-Fi first.</string>
+  <string name="scan_status_start">Your IP: %1$s — scanning %2$s0/24…</string>
+  <string name="scan_progress">Scanning… %1$d/254 addresses — %2$d device(s) found</string>
+  <string name="scan_done">✅ Scan complete: %1$d device(s), %2$d suspect(s). Remember Lens + Infrared + Checklist: Wi-Fi alone cannot see everything.</string>
+  <string name="reason_rtsp">RTSP video port open</string>
+  <string name="reason_dvr">typical camera/DVR port</string>
+  <string name="reason_8000">port 8000 (often cameras)</string>
+  <string name="reason_web">web interface</string>
+  <string name="reason_vendor">camera name/maker</string>
+  <string name="reason_mdns">video service advertised (mDNS)</string>
+  <string name="camera_tag">[camera/ONVIF]</string>
+  <string name="cameras_word">(cameras)</string>
+  <string name="lens_title">🔦 Lens reflection mode</string>
+  <string name="infra_title">🌙 Infrared mode</string>
+  <string name="infra_guide">1. Turn off every light and close the curtains.
+2. Sweep the room slowly with the phone camera.
+3. Infrared night-vision LEDs appear as bright purple/white dots on screen, invisible to the naked eye.
+4. Tip: the front camera often has a weaker infrared filter — try both.
+⚠️ This only works if night vision is switched on.</string>
+  <string name="lens_guide">1. Turn on the torch below, ideally in a dark room.
+2. Hold the phone near your eyes and sweep slowly: smoke detector, clock, socket, TV, mirror, air conditioning…
+3. A camera lens returns a sharp blue/purple reflection, like a tiny shining eye, unlike an ordinary reflection.
+4. Move closer to anything that shines to check it.</string>
+  <string name="torch_off">🔦 Torch: OFF</string>
+  <string name="torch_on">🔦 Torch: ON</string>
+  <string name="flip_camera">🔄 Front/back camera</string>
+  <string name="checklist_title">✅ Inspection checklist</string>
+  <string name="checklist_intro">Tick each place you have checked (Lens + Infrared + your own eyes). The score rises as you go. An unticked place means “not checked yet”, not “safe”.</string>
+  <string name="safety_score">Safety score: %1$d%% (%2$d/%3$d checked)</string>
+  <string name="inspection_complete"> 🎉 Full inspection — stay alert, no method is 100%.</string>
+  <string name="found_camera">🚨 If you find a suspect camera: do not touch it, take photos, cover it, leave the room, call reception / the owner, then the police if it is in a private space (bedroom, bathroom). Keep the evidence.</string>
+  <string name="info_title">💡 Truth, limits and ideas</string>
+  <string name="info_limits">WHAT SAFEROOM CAN DO
+• List devices on the same Wi-Fi as you, with names, likely makers and open camera ports.
+• Help you spot a lens reflection and infrared LEDs.
+• Guide you with a complete checklist.
+
+WHAT IT CANNOT DO (honestly, nobody can)
+• Switch off somebody else’s camera: that would be hacking, illegal and technically blocked. The right action is cover, photograph and report.
+• See a camera that is not on this Wi-Fi (SD card, 4G, separate network, switched off).
+• Guarantee 100% that there is no camera.
+• Scan a network you are not connected to.</string>
+  <string name="info_ideas">IDEAS FOR WHAT COMES NEXT 🚀
+• Scan history by place (hotel, date, result)
+• Shareable PDF report (evidence for reception/police)
+• Travel mode: one button, four guided checks in 5 minutes
+• Bluetooth/BLE detection of nearby cameras and trackers
+• Known-camera signature database, updated online
+• Alert if a new suspect device joins the Wi-Fi at night
+• Photo-assisted mirror test and simple microphone/RF noise check
+• Premium version: unlimited reports, history and alerts</string>
+  <string name="info_footer">SafeRoom v1.0 — made for Reda. No data leaves your phone: every scan happens locally, on the network you are connected to.</string>
+  <string-array name="checklist_items">
+    <item>Smoke / CO detector (hole or lens?)</item>
+    <item>Bedside clock, alarm or radio</item>
+    <item>Power sockets and unknown USB chargers</item>
+    <item>TV and TV box (built-in camera?)</item>
+    <item>Mirrors: finger test (no gap between finger and reflection = suspect)</item>
+    <item>Air conditioning / ventilation / grille</item>
+    <item>Lamps and lampshades</item>
+    <item>Frames, pictures and decor facing the bed</item>
+    <item>Bathroom: mirror, shower, detector</item>
+    <item>Plants, soft toys and books facing bed/shower</item>
+    <item>Wi-Fi router and unknown connected objects</item>
+    <item>Windows and balcony: outdoor camera pointing inside?</item>
+    <item>Wi-Fi scan done, no suspect device</item>
+    <item>Infrared mode done in complete darkness</item>
+    <item>Lens reflection mode done in a dark room</item>
+  </string-array>
+</resources>

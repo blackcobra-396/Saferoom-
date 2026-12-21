@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">SafeRoom</string>
+  <string name="tagline">فندق / Airbnb: اكتشف الكاميرات الخفية بصدق.</string>
+  <string name="language">اللغة</string>
+  <string name="tab_wifi">Wi-Fi</string>
+  <string name="tab_lens">العدسة</string>
+  <string name="tab_infra">الأشعة تحت الحمراء</string>
+  <string name="tab_checklist">قائمة الفحص</string>
+  <string name="tab_info">معلومات</string>
+  <string name="scan_title">افحص شبكة Wi-Fi في الغرفة</string>
+  <string name="scan_intro">اتصل بشبكة Wi-Fi الخاصة بالفندق أو Airbnb، ثم ابدأ الفحص. يبحث SafeRoom عن الأجهزة على الشبكة نفسها (ping وARP وmDNS/Bonjour وSSDP/UPnP) ويختبر منافذ الكاميرات الشائعة (RTSP 554 و8554 وHTTP 80/8080…).
+
+⚠️ حدّ صريح: الكاميرا غير المتصلة بهذه الشبكة (بطاقة SD أو 4G أو شبكة أخرى) لن تظهر هنا. اجمع هذا الفحص مع وضع العدسة والأشعة تحت الحمراء وقائمة الفحص.</string>
+  <string name="scan_start">📡 بدء فحص Wi-Fi</string>
+  <string name="scan_again">📡 إعادة فحص Wi-Fi</string>
+  <string name="scan_running">⏳ جارٍ الفحص…</string>
+  <string name="no_device">لا توجد أجهزة بعد. ابدأ الفحص.</string>
+  <string name="suspect">🔴 مشبوه</string>
+  <string name="check_device">🟠 يحتاج إلى تحقق</string>
+  <string name="normal">🟢 طبيعي على الأرجح</string>
+  <string name="score">النتيجة %1$d</string>
+  <string name="unknown_device">جهاز غير معروف</string>
+  <string name="ip">IP: %1$s</string>
+  <string name="mac">MAC: %1$s</string>
+  <string name="vendor">الشركة المصنعة المحتملة: %1$s</string>
+  <string name="open_ports">المنافذ المفتوحة: %1$s</string>
+  <string name="clues">المؤشرات: %1$s</string>
+  <string name="seen_via">ظهر عبر: %1$s</string>
+  <string name="no_wifi">❌ لم يتم اكتشاف Wi-Fi. اتصل أولاً بشبكة الغرفة.</string>
+  <string name="scan_status_start">عنوان IP الخاص بك: %1$s — فحص الشبكة %2$s0/24…</string>
+  <string name="scan_progress">جارٍ الفحص… %1$d/254 عنوانًا — تم العثور على %2$d جهاز</string>
+  <string name="scan_done">✅ اكتمل الفحص: %1$d جهاز، %2$d مشبوه. تذكّر العدسة والأشعة تحت الحمراء وقائمة الفحص: شبكة Wi-Fi وحدها لا ترى كل شيء.</string>
+  <string name="reason_rtsp">منفذ فيديو RTSP مفتوح</string>
+  <string name="reason_dvr">منفذ شائع للكاميرا/DVR</string>
+  <string name="reason_8000">المنفذ 8000 (غالبًا للكاميرات)</string>
+  <string name="reason_web">واجهة ويب</string>
+  <string name="reason_vendor">اسم/شركة كاميرا</string>
+  <string name="reason_mdns">خدمة فيديو معلنة (mDNS)</string>
+  <string name="camera_tag">[كاميرا/ONVIF]</string>
+  <string name="cameras_word">(كاميرات)</string>
+  <string name="lens_title">🔦 وضع انعكاس العدسة</string>
+  <string name="infra_title">🌙 وضع الأشعة تحت الحمراء</string>
+  <string name="infra_guide">1. أطفئ كل الأضواء وأغلق الستائر.
+2. امسح الغرفة ببطء بكاميرا الهاتف.
+3. تظهر مصابيح الأشعة تحت الحمراء للرؤية الليلية كنقاط بنفسجية/بيضاء ساطعة على الشاشة، ولا تُرى بالعين المجردة.
+4. نصيحة: غالبًا يكون مرشح الأشعة تحت الحمراء في الكاميرا الأمامية أضعف — جرّب الكاميرتين.
+⚠️ يعمل هذا فقط إذا كانت الرؤية الليلية مشغّلة.</string>
+  <string name="lens_guide">1. شغّل المصباح أدناه، ويفضّل أن تكون الغرفة مظلمة.
+2. أمسك الهاتف قرب عينيك وامسح ببطء: كاشف الدخان، الساعة، المقبس، التلفاز، المرآة، المكيّف…
+3. تعكس عدسة الكاميرا انعكاسًا أزرق/بنفسجيًا حادًا، مثل عين صغيرة لامعة، يختلف عن الانعكاس العادي.
+4. اقترب من أي نقطة لامعة للتحقق منها.</string>
+  <string name="torch_off">🔦 المصباح: متوقف</string>
+  <string name="torch_on">🔦 المصباح: يعمل</string>
+  <string name="flip_camera">🔄 الكاميرا الأمامية/الخلفية</string>
+  <string name="checklist_title">✅ قائمة فحص الغرفة</string>
+  <string name="checklist_intro">ضع علامة على كل مكان فحصته (العدسة + الأشعة تحت الحمراء + عيناك). ترتفع النتيجة تدريجيًا. المكان غير المعلّم يعني «لم يُفحص بعد»، وليس «آمنًا».</string>
+  <string name="safety_score">نتيجة الأمان: %1$d%% (%2$d/%3$d تم فحصها)</string>
+  <string name="inspection_complete"> 🎉 اكتمل الفحص — ابقَ يقظًا، فلا توجد طريقة مضمونة 100٪.</string>
+  <string name="found_camera">🚨 إذا وجدت كاميرا مشبوهة: لا تلمسها، التقط صورًا، غطّها، غادر الغرفة، اتصل بالاستقبال/المالك، ثم بالشرطة إذا كانت في مكان خاص (غرفة نوم أو حمّام). احتفظ بالأدلة.</string>
+  <string name="info_title">💡 الحقيقة والحدود والأفكار</string>
+  <string name="info_limits">ما يمكن أن يفعله SafeRoom
+• سرد الأجهزة على شبكة Wi-Fi نفسها، مع الأسماء والشركات المحتملة ومنافذ الكاميرات المفتوحة.
+• مساعدتك على اكتشاف انعكاس العدسة ومصابيح الأشعة تحت الحمراء.
+• إرشادك بقائمة فحص كاملة.
+
+ما لا يمكنه فعله (بصدق، لا يستطيع أحد ذلك)
+• إطفاء كاميرا شخص آخر: هذا اختراق غير قانوني ومحظور تقنيًا. الإجراء الصحيح هو التغطية والتصوير والإبلاغ.
+• رؤية كاميرا غير متصلة بهذه الشبكة (بطاقة SD أو 4G أو شبكة منفصلة أو مطفأة).
+• ضمان عدم وجود كاميرا بنسبة 100٪.
+• فحص شبكة غير متصل بها.</string>
+  <string name="info_ideas">أفكار للمرحلة التالية 🚀
+• سجل الفحوصات حسب المكان (الفندق والتاريخ والنتيجة)
+• تقرير PDF قابل للمشاركة (دليل للاستقبال/الشرطة)
+• وضع السفر: زر واحد وأربعة فحوصات موجهة في 5 دقائق
+• اكتشاف Bluetooth/BLE للكاميرات وأجهزة التتبع القريبة
+• قاعدة توقيعات للكاميرات المعروفة محدثة عبر الإنترنت
+• تنبيه إذا انضم جهاز مشبوه جديد إلى Wi-Fi ليلًا
+• اختبار مرآة بمساعدة الصورة وفحص بسيط للميكروفون/ضوضاء RF
+• نسخة Premium: تقارير وسجل وتنبيهات غير محدودة</string>
+  <string name="info_footer">SafeRoom v1.0 — صُنع من أجل Reda. لا تغادر أي بيانات هاتفك: يتم كل الفحص محليًا على الشبكة المتصل بها.</string>
+  <string-array name="checklist_items">
+    <item>كاشف الدخان / أول أكسيد الكربون (ثقب أو عدسة؟)</item>
+    <item>ساعة أو منبّه أو راديو بجانب السرير</item>
+    <item>المقابس الكهربائية وشواحن USB غير المعروفة</item>
+    <item>التلفاز وجهاز التلفاز (كاميرا مدمجة؟)</item>
+    <item>المرايا: اختبار الإصبع (لا فجوة بين الإصبع والانعكاس = مشبوه)</item>
+    <item>المكيّف / التهوية / الشبكة</item>
+    <item>المصابيح وأغطيتها</item>
+    <item>الإطارات والصور والزينة المقابلة للسرير</item>
+    <item>الحمّام: المرآة والدش والكاشف</item>
+    <item>النباتات والدمى والكتب المقابلة للسرير/الدش</item>
+    <item>جهاز توجيه Wi-Fi والأجهزة المتصلة غير المعروفة</item>
+    <item>النوافذ والشرفة: كاميرا خارجية موجهة إلى الداخل؟</item>
+    <item>تم فحص Wi-Fi ولا يوجد جهاز مشبوه</item>
+    <item>تم وضع الأشعة تحت الحمراء في ظلام كامل</item>
+    <item>تم وضع انعكاس العدسة في غرفة مظلمة</item>
+  </string-array>
+</resources>

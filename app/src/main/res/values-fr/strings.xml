@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">SafeRoom</string>
+  <string name="tagline">Hôtel / Airbnb : repère les caméras cachées, honnêtement.</string>
+  <string name="language">Langue</string>
+  <string name="tab_wifi">Wi-Fi</string>
+  <string name="tab_lens">Lentille</string>
+  <string name="tab_infra">Infrarouge</string>
+  <string name="tab_checklist">Checklist</string>
+  <string name="tab_info">Infos</string>
+  <string name="scan_title">Scanner le Wi-Fi de la chambre</string>
+  <string name="scan_intro">Connecte-toi au Wi-Fi de l’hôtel/Airbnb, puis lance le scan. SafeRoom cherche les appareils sur le même réseau (ping, ARP, mDNS/Bonjour, SSDP/UPnP) et teste les ports typiques des caméras (RTSP 554, 8554, HTTP 80/8080…).
+
+⚠️ Limite honnête : une caméra non connectée à ce Wi-Fi (carte SD, 4G, autre réseau) ne sera PAS visible ici. Combine avec les modes Lentille, Infrarouge et la Checklist.</string>
+  <string name="scan_start">📡 Lancer le scan Wi-Fi</string>
+  <string name="scan_again">📡 Relancer le scan Wi-Fi</string>
+  <string name="scan_running">⏳ Scan en cours…</string>
+  <string name="no_device">Aucun appareil pour l’instant. Lance un scan.</string>
+  <string name="suspect">🔴 SUSPECT</string>
+  <string name="check_device">🟠 À vérifier</string>
+  <string name="normal">🟢 Probablement normal</string>
+  <string name="score">score %1$d</string>
+  <string name="unknown_device">Appareil inconnu</string>
+  <string name="ip">IP : %1$s</string>
+  <string name="mac">MAC : %1$s</string>
+  <string name="vendor">Fabricant probable : %1$s</string>
+  <string name="open_ports">Ports ouverts : %1$s</string>
+  <string name="clues">Indices : %1$s</string>
+  <string name="seen_via">Vu via : %1$s</string>
+  <string name="no_wifi">❌ Pas de Wi-Fi détecté. Connecte-toi au Wi-Fi de la chambre d’abord.</string>
+  <string name="scan_status_start">Ton IP : %1$s — scan du réseau %2$s0/24…</string>
+  <string name="scan_progress">Scan… %1$d/254 adresses — %2$d appareil(s) trouvé(s)</string>
+  <string name="scan_done">✅ Scan terminé : %1$d appareil(s), %2$d suspect(s). Pense aux modes Lentille + Infrarouge + Checklist : le Wi-Fi seul ne voit pas tout.</string>
+  <string name="reason_rtsp">port vidéo RTSP ouvert</string>
+  <string name="reason_dvr">port typique caméra/DVR</string>
+  <string name="reason_8000">port 8000 (souvent caméras)</string>
+  <string name="reason_web">interface web</string>
+  <string name="reason_vendor">nom/fabricant de caméra</string>
+  <string name="reason_mdns">service vidéo annoncé (mDNS)</string>
+  <string name="camera_tag">[caméra/ONVIF]</string>
+  <string name="cameras_word">(caméras)</string>
+  <string name="lens_title">🔦 Mode reflet de lentille</string>
+  <string name="infra_title">🌙 Mode infrarouge</string>
+  <string name="infra_guide">1. Éteins toutes les lumières, ferme les rideaux.
+2. Balaie lentement la pièce avec la caméra du téléphone.
+3. Les LED infrarouges de vision nocturne apparaissent comme des points violets/blancs brillants à l’écran, invisibles à l’œil nu.
+4. Astuce : la caméra avant a souvent moins de filtre infrarouge — essaie les deux.
+⚠️ Ne marche que si la vision nocturne est allumée.</string>
+  <string name="lens_guide">1. Allume la torche ci-dessous, pièce sombre si possible.
+2. Tiens le téléphone près de tes yeux et balaie lentement : détecteur de fumée, réveil, prise, télé, miroir, climatisation…
+3. Une lentille de caméra renvoie un reflet net bleu/violet, comme un petit œil qui brille, différent d’un reflet normal.
+4. Approche-toi de tout point qui brille pour vérifier.</string>
+  <string name="torch_off">🔦 Torche : OFF</string>
+  <string name="torch_on">🔦 Torche : ON</string>
+  <string name="flip_camera">🔄 Caméra avant/arrière</string>
+  <string name="checklist_title">✅ Checklist d’inspection</string>
+  <string name="checklist_intro">Coche chaque endroit vérifié (Lentille + Infrarouge + œil nu). Le score monte au fur et à mesure. Un endroit non coché = pas encore vérifié, pas « sûr ».</string>
+  <string name="safety_score">Score de sécurité : %1$d %% (%2$d/%3$d vérifiés)</string>
+  <string name="inspection_complete"> 🎉 Inspection complète — reste vigilant, aucune méthode n’est à 100 %.</string>
+  <string name="found_camera">🚨 Si tu trouves une caméra suspecte : ne la touche pas, prends des photos, couvre-la, sors de la pièce, appelle la réception / le propriétaire, puis la police si c’est dans un espace privé (chambre, salle de bain). Garde les preuves.</string>
+  <string name="info_title">💡 Vérité, limites et idées</string>
+  <string name="info_limits">CE QUE SAFEROOM PEUT FAIRE
+• Lister les appareils sur le même Wi-Fi que toi, avec noms, fabricants probables et ports de caméra ouverts.
+• T’aider à repérer un reflet de lentille et des LED infrarouges.
+• Te guider avec une checklist complète.
+
+CE QU’ELLE NE PEUT PAS FAIRE (personne ne peut, honnêtement)
+• Éteindre la caméra de quelqu’un d’autre : ce serait du piratage, illégal, et techniquement bloqué. La bonne action : couvrir, photographier, signaler.
+• Voir une caméra non connectée à ce Wi-Fi (carte SD, 4G, réseau séparé, éteinte).
+• Garantir à 100 % qu’il n’y a aucune caméra.
+• Scanner un réseau auquel tu n’es pas connecté.</string>
+  <string name="info_ideas">IDÉES POUR LA SUITE 🚀
+• Historique des scans par lieu (hôtel, date, résultat)
+• Rapport PDF partageable (preuves pour la réception/police)
+• Mode voyage : un seul bouton, les 4 vérifications guidées en 5 minutes
+• Détection Bluetooth/BLE des caméras et trackers à proximité
+• Base de signatures de caméras connues, mise à jour en ligne
+• Alerte si un nouvel appareil suspect rejoint le Wi-Fi pendant la nuit
+• Test miroir assisté par photo, détection de micro (bruit RF simple)
+• Version premium : rapports illimités, historique, alertes</string>
+  <string name="info_footer">SafeRoom v1.0 — fait pour Reda. Aucune donnée ne quitte ton téléphone : tout le scan se fait en local, sur le réseau auquel tu es connecté.</string>
+  <string-array name="checklist_items">
+    <item>Détecteur de fumée / CO (trou ou lentille ?)</item>
+    <item>Réveil, horloge, radio de chevet</item>
+    <item>Prises électriques et chargeurs USB inconnus</item>
+    <item>Téléviseur et boîtier TV (caméra intégrée ?)</item>
+    <item>Miroirs : test du doigt (pas d’espace entre doigt et reflet = suspect)</item>
+    <item>Climatisation / ventilation / grille</item>
+    <item>Lampes et abat-jour</item>
+    <item>Cadres, tableaux, objets déco face au lit</item>
+    <item>Salle de bain : miroir, douche, détecteur</item>
+    <item>Plantes, peluches, livres face au lit/douche</item>
+    <item>Routeur Wi-Fi et objets connectés inconnus</item>
+    <item>Fenêtres et balcon : caméra extérieure tournée vers l’intérieur ?</item>
+    <item>Scan Wi-Fi fait, aucun appareil suspect</item>
+    <item>Mode infrarouge fait dans le noir complet</item>
+    <item>Mode reflet de lentille fait pièce sombre</item>
+  </string-array>
+</resources>
