@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 export JAVA_HOME="${JAVA_HOME:-$HOME/workspace/.rifq-build/jdk}"
-SDK="${ANDROID_SDK:-$HOME/workspace/.rifq-build/android-sdk}"
+SDK="${ANDROID_SDK:-${ANDROID_HOME:-$HOME/workspace/.rifq-build/android-sdk}}"
 BT="$SDK/build-tools/35.0.0"
 JAR="$SDK/platforms/android-35/android.jar"
 export PATH="$JAVA_HOME/bin:$PATH"
