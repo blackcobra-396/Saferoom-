@@ -28,7 +28,7 @@ active yet). Languages: French, English, Arabic (RTL).
 
 ## Download
 Latest debug APK (always the newest build):
-https://github.com/blackcobra-396/saferoom/releases/download/latest-debug/saferoom.apk
+https://github.com/blackcobra-396/Saferoom-/releases/download/latest-debug/saferoom.apk
 
 ## Build
 `./build-apk.sh` (JDK 17 + Android SDK build-tools 35, no Gradle).
@@ -40,3 +40,9 @@ and publishes the `latest-debug` release.
 - Privacy policy: `docs/PRIVACY_POLICY.md`
 - Store listing FR/EN/AR: `docs/PLAY_STORE_LISTING.md`
 - AdMob preparation and how monetisation works: `docs/ADMOB_GUIDE.md`
+
+
+## Copyright & security
+Copyright (c) 2026 Reda. All rights reserved — proprietary software,
+no open-source licence, copying or reuse prohibited (see `LICENSE`).
+Security standard and honest limits: see `SECURITY.md`.

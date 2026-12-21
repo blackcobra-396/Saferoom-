@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Encrypted traffic only. The local network scan uses raw sockets/UDP
+     discovery on the user's own Wi-Fi; the app itself sends no data out. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

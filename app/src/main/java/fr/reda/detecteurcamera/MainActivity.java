@@ -1,8 +1,15 @@
+/*
+ * SafeRoom
+ * Copyright (c) 2026 Reda. All rights reserved.
+ * Proprietary software. Copying, redistribution or reuse is prohibited
+ * without prior written permission. See LICENSE.
+ */
 package fr.reda.detecteurcamera;
 
 import android.Manifest;
 import android.app.Activity;
 import android.content.Context;
+import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
@@ -19,6 +26,7 @@ import android.net.nsd.NsdManager;
 import android.net.nsd.NsdServiceInfo;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
+import android.os.Debug;
 import android.os.Handler;
 import android.os.HandlerThread;
 import android.util.Log;
@@ -85,6 +93,10 @@ public class MainActivity extends Activity {
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
+        // Basic integrity / anti-tamper check: refuse debuggable or
+        // debugger-attached builds. This raises the bar; it is not absolute.
+        boolean debuggable = (getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0;
+        if (debuggable || Debug.isDebuggerConnected()) { finish(); return; }
         if (checkSelfPermission(Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED)
             requestPermissions(new String[]{Manifest.permission.CAMERA}, 1);
         LinearLayout root = new LinearLayout(this);
@@ -533,12 +545,12 @@ public class MainActivity extends Activity {
                                 }
                                 public void onConfigureFailed(CameraCaptureSession s) {}
                             }, camHandler);
-                    } catch (Exception e) { Log.e("cam", "session", e); }
+                    } catch (Exception e) { /* no logging in release */ }
                 }
                 public void onDisconnected(CameraDevice d) { d.close(); }
                 public void onError(CameraDevice d, int e) { d.close(); }
             }, camHandler);
-        } catch (Exception e) { Log.e("cam", "open", e); }
+        } catch (Exception e) { /* no logging in release */ }
     }
 
     void applyTorch() {
@@ -551,7 +563,7 @@ public class MainActivity extends Activity {
                 torchOn ? CaptureRequest.FLASH_MODE_TORCH : CaptureRequest.FLASH_MODE_OFF);
             b.set(CaptureRequest.CONTROL_AF_MODE, CaptureRequest.CONTROL_AF_MODE_CONTINUOUS_PICTURE);
             camSession.setRepeatingRequest(b.build(), null, camHandler);
-        } catch (Exception e) { Log.e("cam", "torch", e); }
+        } catch (Exception e) { /* no logging in release */ }
     }
 
     void closeCamera() {
