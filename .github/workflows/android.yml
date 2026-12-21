@@ -1,0 +1,38 @@
+name: SafeRoom — Build Android Debug APK
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build APK
+        env:
+          ANDROID_SDK: ${{ env.ANDROID_HOME }}
+        run: |
+          chmod +x build-apk.sh
+          ./build-apk.sh
+          cp "$HOME/workspace/your_files/saferoom/saferoom.apk" saferoom.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: saferoom-debug-apk
+          path: saferoom.apk
+      - name: Publish latest-debug release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest-debug
+          name: "SafeRoom (Latest Debug)"
+          prerelease: true
+          overwrite_files: true
+          generate_release_notes: true
+          files: saferoom.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
